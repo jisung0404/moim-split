@@ -28,7 +28,7 @@ export function makeMeeting(title: string, date: string, names: string[]): Meeti
   }
 }
 function sample() {
-  const m = makeMeeting('성수동 저녁 모임', today(), ['지우', '민준', '서연', '도윤'])
+  const m = makeMeeting('성수동 저녁 모임', today(), ['지성', '정빈', '정혁', '현우'])
   m.sample = true
   const ids = m.members.map((p) => p.id)
   const line = (
